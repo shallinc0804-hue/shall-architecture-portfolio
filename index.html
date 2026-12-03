@@ -183,6 +183,8 @@
       .sec-title { margin: 0; font-family: var(--font-en); font-size: clamp(34px, 5.4vw, 58px); font-weight: 700; letter-spacing: 0.14em; line-height: 1.1; }
       .sec-title small { display: block; font-family: var(--font-jp); font-size: 13px; font-weight: 500; letter-spacing: 0.3em; color: var(--muted); margin-top: 10px; }
       .sec-note { color: var(--muted); font-size: 14px; max-width: 420px; margin: 0; }
+      .br-pc { display: none; }
+      @media (min-width: 861px) { .br-pc { display: inline; } .photos-note { max-width: 600px; } }
 
       /* ---------- filters ---------- */
       .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
@@ -499,7 +501,7 @@
     <section id="photos">
       <div class="sec-head reveal">
         <h2 class="sec-title">PHOTOS<small>竣工写真ギャラリー</small></h2>
-        <p class="sec-note">映像とあわせて撮影した竣工写真の一部を、物件ごとに紹介します。写真を押すと拡大表示します。</p>
+        <p class="sec-note photos-note">映像とあわせて撮影した竣工写真の一部を、物件ごとに紹介します。<br class="br-pc" />写真を押すと拡大表示します。</p>
       </div>
 
       <div class="filters reveal" role="group" aria-label="写真の絞り込み">
