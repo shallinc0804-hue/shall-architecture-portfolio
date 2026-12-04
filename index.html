@@ -84,7 +84,7 @@
         --muted: #a3a29b;
         --faint: #6d6c66;
         --line: rgba(244, 243, 239, 0.14);
-        --teal: #306fdb;
+        --teal: #1e6fff;
         --teal-deep: rgba(20, 52, 112, 0.88);
         --font-en: "Archivo", "Noto Sans JP", sans-serif;
         --font-jp: "Zen Kaku Gothic New", "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif;
@@ -415,6 +415,21 @@
       /* ---------- v14: stills mobile spacing, about list gap (2026-12-04) ---------- */
       .service-list { margin-top: 28px; }
       @media (max-width: 860px) { .stills { padding: 0 24px; gap: 10px; } }
+    
+      /* ---------- v15: vivid blue, hero btn, title sizes (2026-12-04) ---------- */
+      .btn-blue { background: var(--teal); border-color: var(--teal); color: #fff; }
+      .hero h1 .en { font-size: clamp(11px, 1.5vw, 16px); margin-top: 10px; }
+      .sec-title, .contact-big { font-size: clamp(28px, 4.2vw, 46px); }
+      @media (max-width: 860px) { .brand-logo { height: 15px; } }
+    
+      /* ---------- v16: about quote two lines on mobile (2026-12-04) ---------- */
+      @media (max-width: 860px) { .about-quote { font-size: 13.5px; line-height: 1.65; letter-spacing: 0.01em; } }
+    
+      /* ---------- v17: footer sns icons without circles (2026-12-04) ---------- */
+      .f-sns a { border: none; border-radius: 0; width: auto; height: auto; padding: 6px; }
+    
+      /* ---------- v18: sidebar menu text smaller (2026-12-04) ---------- */
+      @media (max-width: 860px) { .site-head .site-nav a { font-size: 16px; padding: 15px 0; } }
     </style>
   </head>
   <body>
@@ -452,8 +467,7 @@
         <h1>建築竣工映像<span class="en">CAPTURING SPACE AND LIGHT</span></h1>
         <p class="hero-lead">設計の意図がかたちになる瞬間を、映像に残す。神戸の映像制作会社 Shall の建築映像ギャラリーです。</p>
         <div class="hero-actions">
-          <a class="btn btn-solid" href="#works">実績を見る</a>
-          <a class="btn btn-ghost" href="#contact">撮影の相談</a>
+          <a class="btn btn-blue" href="#contact">撮影の相談をする</a>
         </div>
       </div>
     </div>
@@ -483,7 +497,6 @@
           <figcaption class="work-cap">
             <span class="work-cat">FACILITY — PR動画</span>
             <h3 class="work-title">KONA OCEAN CLUB PR動画</h3>
-            <p class="work-client">KONA OCEAN CLUB</p>
             <p class="work-desc">海に面したクラブ施設のPR動画。食と滞在、そこで過ごす時間の魅力を映像で伝える。</p>
           </figcaption>
         </figure>
@@ -497,7 +510,6 @@
           <figcaption class="work-cap">
             <span class="work-cat">BRAND — ブランドイメージ</span>
             <h3 class="work-title">KONA ブランドイメージ</h3>
-            <p class="work-client">KONA RESORT AWAJI KAI</p>
             <p class="work-desc">淡路島のリゾートのブランドイメージ映像。ドローン空撮で、海と島の風景の中にある施設を描く。</p>
           </figcaption>
         </figure>
@@ -646,9 +658,7 @@
       <h2 class="contact-big reveal">CONTACT</h2>
       <p class="reveal">竣工映像・施設PR・ブランドムービーの撮影相談を受け付けています。公式サイトのお問い合わせフォーム、または Instagram のDMからお気軽にご連絡ください。</p>
       <div class="contact-actions reveal">
-        <a class="btn btn-solid" href="https://www.shallinc.net/" target="_blank" rel="noopener">公式サイトで問い合わせる</a>
-        <a class="btn btn-ghost" href="https://www.instagram.com/shall.inc/" target="_blank" rel="noopener">Instagram — @shall.inc</a>
-        <a class="btn btn-ghost" href="https://www.youtube.com/@ShallInc." target="_blank" rel="noopener">YouTube — Shall Inc.</a>
+        <a class="btn btn-blue" href="https://www.shallinc.net/" target="_blank" rel="noopener">公式サイトで問い合わせる</a>
       </div>
     </section>
 
