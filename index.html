@@ -1131,5 +1131,27 @@
         });
       })();
     </script>
+  
+    <script>
+      (function () {
+        var vids = document.querySelectorAll('video');
+        function tryPlay(v) {
+          v.muted = true;
+          v.defaultMuted = true;
+          v.setAttribute('playsinline', '');
+          var p = v.play();
+          if (p && p.catch) { p.catch(function () {}); }
+        }
+        vids.forEach(function (v) {
+          tryPlay(v);
+          v.addEventListener('canplay', function () { tryPlay(v); });
+        });
+        ['touchstart', 'click'].forEach(function (ev) {
+          document.addEventListener(ev, function () {
+            vids.forEach(function (v) { if (v.paused) { tryPlay(v); } });
+          }, { passive: true });
+        });
+      })();
+    </script>
   </body>
 </html>
