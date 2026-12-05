@@ -564,6 +564,11 @@
         .work-thumb img.colored { filter: grayscale(0); }
         .stills img.colored { filter: grayscale(0) brightness(1); }
       }
+    
+      /* ---------- v53: colour change starts a bit later (mobile) (2026-12-05) ---------- */
+      @media (max-width: 860px) {
+        .work-thumb img.colored, .stills img.colored { transition-delay: 0.35s; }
+      }
     </style>
   </head>
   <body>
