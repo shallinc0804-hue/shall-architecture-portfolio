@@ -531,6 +531,19 @@
     
       /* ---------- v45: note logo nudged down (2026-12-05) ---------- */
       .note-logo { transform: translateY(2px); }
+    
+      /* ---------- v46: menu note icon nudged left (2026-12-05) ---------- */
+      @media (max-width: 860px) { .menu-sns a:last-child { margin-right: 6px; } }
+    
+      /* ---------- v47: CTA buttons wider (mobile) (2026-12-05) ---------- */
+      @media (max-width: 860px) { .btn { padding: 15px 40px; } }
+    
+      /* ---------- v48: note logo smaller, footer icon gap centred (2026-12-05) ---------- */
+      .note-logo { height: 12px; }
+      .f-sns a { width: 46px; }
+    
+      /* ---------- v49: contact button left-aligned (desktop) (2026-12-05) ---------- */
+      @media (min-width: 861px) { .contact-actions { justify-content: flex-start; } }
     </style>
   </head>
   <body>
@@ -593,7 +606,6 @@
     <section id="works">
       <div class="sec-head reveal">
         <h2 class="sec-title">WORKS<small>実績ギャラリー</small></h2>
-        <p class="sec-note">竣工映像から施設PR、ブランドイメージまで。</p>
       </div>
 
 
