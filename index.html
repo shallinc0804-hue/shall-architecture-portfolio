@@ -544,6 +544,19 @@
     
       /* ---------- v49: contact button left-aligned (desktop) (2026-12-05) ---------- */
       @media (min-width: 861px) { .contact-actions { justify-content: flex-start; } }
+    
+      /* ---------- v50: menu sns grouped left, note first (2026-12-05) ---------- */
+      @media (max-width: 860px) {
+        .menu-sns { justify-content: flex-start; gap: 26px; }
+        .menu-sns a:first-child { order: 2; }
+        .menu-sns a:last-child { order: 1; margin-right: 0; }
+      }
+    
+      /* ---------- v51: menu sns order swapped (2026-12-05) ---------- */
+      @media (max-width: 860px) {
+        .menu-sns a:first-child { order: 1; }
+        .menu-sns a:last-child { order: 2; }
+      }
     </style>
   </head>
   <body>
