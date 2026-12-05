@@ -939,7 +939,7 @@
         var targets = document.querySelectorAll('.work-thumb img, .stills img');
         var io = new IntersectionObserver(function (entries) {
           entries.forEach(function (e) {
-            if (e.isIntersecting) { e.target.classList.add('colored'); io.unobserve(e.target); }
+            e.target.classList.toggle('colored', e.isIntersecting);
           });
         }, { threshold: 0.3 });
         targets.forEach(function (t) { io.observe(t); });
