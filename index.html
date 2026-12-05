@@ -557,6 +557,13 @@
         .menu-sns a:first-child { order: 1; }
         .menu-sns a:last-child { order: 2; }
       }
+    
+      /* ---------- v52: scroll into view -> colour (mobile) (2026-12-05) ---------- */
+      @media (max-width: 860px) {
+        .work-thumb img, .stills img { transition: filter 0.9s ease; }
+        .work-thumb img.colored { filter: grayscale(0); }
+        .stills img.colored { filter: grayscale(0) brightness(1); }
+      }
     </style>
   </head>
   <body>
@@ -923,6 +930,19 @@
           t.setAttribute('aria-expanded', open ? 'true' : 'false');
         });
         n.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', close); });
+      })();
+    </script>
+  
+    <script>
+      (function () {
+        if (!('IntersectionObserver' in window)) return;
+        var targets = document.querySelectorAll('.work-thumb img, .stills img');
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { e.target.classList.add('colored'); io.unobserve(e.target); }
+          });
+        }, { threshold: 0.3 });
+        targets.forEach(function (t) { io.observe(t); });
       })();
     </script>
   </body>
